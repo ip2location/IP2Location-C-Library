@@ -97,7 +97,7 @@ jobs:
           test "$(dpkg-deb --field "${PKG}" Version)" = "${VERSION}"
 
       - name: Upload workflow artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: ip2location-${{ steps.version.outputs.version }}-${{ matrix.arch }}
           path: ip2location-${{ steps.version.outputs.version }}-${{ matrix.arch }}.deb

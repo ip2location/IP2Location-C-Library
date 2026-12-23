@@ -1,4 +1,4 @@
-%define	version 8.7.0
+%define	version 8.7.1
 
 Name:		IP2Location
 Summary:	C library for mapping IP address to geolocation information
@@ -122,6 +122,10 @@ install -p data/IPV6-COUNTRY.BIN %{buildroot}%{_datadir}/%{name}/IPV6-COUNTRY.SA
 
 
 %changelog
+* Wed Dec 23 2026 IP2Location <support@ip2location.com> - 8.7.1
+- fixed shared library symlinks and file ownership in debian package
+- added github actions workflow to build debian packages
+
 * Tue Sep 02 2025 IP2Location <support@ip2location.com> - 8.7.0
 - added as domain, as usage type, and as cidr fields
 

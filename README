@@ -23,8 +23,15 @@ For more details, please visit:
 ### Debian
 
 ```
-curl -LO https://github.com/chrislim2888/IP2Location-C-Library/releases/download/8.7.0/ip2location-8.7.0.deb
-sudo dpkg -i ip2location-8.7.0.deb
+curl -LO https://github.com/ip2location/IP2Location-C-Library/releases/download/x.y.z/ip2location-x.y.z-amd64.deb
+sudo dpkg -i ip2location-x.y.z-amd64.deb
+```
+
+For ARM64:
+
+```
+curl -LO https://github.com/ip2location/IP2Location-C-Library/releases/download/x.y.z/ip2location-x.y.z-arm64.deb
+sudo dpkg -i ip2location-x.y.z-arm64.deb
 ```
 
 
